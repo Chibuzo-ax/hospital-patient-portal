@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthConnect</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="health-connect-page">
+      <div class="sidebar-ctn">
+        <div class="sidebar-header-ctn">
+          <div class="header-title-ctn">
+            <div class="brand-icon-ctn">
+              <span class="material-symbols-outlined">
+                nest_farsight_seasonal
+              </span>
+            </div>
+            <div class="brand-name-ctn">
+              <h1>HealthConnect</h1>
+            </div>
+          </div>
+
+          <div class="header-btn-links-ctn">
+            <a href="#" class="sidebar-btn-ctn selected-sidebar-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">dashboard</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Dashboard</p>
+              </div>
+            </a>
+
+            <a href="#" class="sidebar-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">calendar_clock</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Appointments</p>
+              </div>
+            </a>
+
+            <a href="#" class="sidebar-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">pill</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Prescription</p>
+              </div>
+            </a>
+
+            <a href="#" class="sidebar-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">mail</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Messages</p>
+              </div>
+            </a>
+
+            <a href="#" class="sidebar-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">folder_open</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Documents</p>
+              </div>
+            </a>
+
+            <a href="#" class="sidebar-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">settings</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Settings</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="sidebar-footer-ctn">
+          <div class="user-profile-ctn">
+            <div class="user-profile-img-ctn">
+              <img src="./images/photo-1517365830460-955ce3ccd263.avif" />
+            </div>
+
+            <div class="user-profile-name-and-id-ctn">
+              <div class="user-profile-name-ctn">
+                <h1>Sophia Clark</h1>
+              </div>
+              <div class="user-profile-id-ctn">
+                <p>ID: 123456</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-btn-link-ctn">
+            <a href="#" class="sidebar-btn-ctn sidebar-footer-btn-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined"> logout </span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Logout</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-ctn">
+        <div class="dashboard-header-content-ctn">
+          <div class="left-dashboard-header-ctn">
+            <div class="dashboard-headers-ctn">
+              <div class="dashboard-header-ctn">
+                <h1>My Health Dashboard</h1>
+              </div>
+              <div class="dashboard-sub-header-ctn">
+                <p>Welcome back, Sophia!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-dashboard-header-ctn">
+            <div class="search-bar-input-grp-ctn">
+              <div class="search-bar-icon-ctn">
+                <span class="material-symbols-outlined">search</span>
+              </div>
+              <div class="search-bar-input-ctn">
+                <input
+                  type="text"
+                  placeholder="Search appointments, prescriptions..."
+                />
+              </div>
+            </div>
+
+            <div class="header-notif-icon-ctn">
+              <span class="material-symbols-outlined"> notifications </span>
+            </div>
+
+            <div class="header-notif-icon-ctn">
+              <span class="material-symbols-outlined"> mail </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-main-content-ctn">
+          <div class="patient-gen-info-ctn">
+            <div class="patient-summary-ctn">
+              <div class="patient-summary-title-ctn">
+                <h1>Patient Summary</h1>
+              </div>
+              <div class="summary-cards-ctn">
+                <!-- Card 1 -->
+                <div class="summary-card-ctn alert-summary-card-ctn">
+                  <div class="summary-card-icon-ctn">
+                    <span class="material-symbols-outlined">warning</span>
+                  </div>
+                  <div class="summary-info-ctn">
+                    <div class="summary-info-header-ctn">
+                      <h1>Important Alert</h1>
+                    </div>
+                    <div class="summary-info-sub-header-ctn">
+                      <p>New test results are available for your view.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="summary-card-ctn status-summary-card-ctn">
+                  <div class="summary-card-icon-ctn">
+                    <span class="material-symbols-outlined"
+                      >health_and_safety</span
+                    >
+                  </div>
+                  <div class="summary-info-ctn">
+                    <div class="summary-info-header-ctn">
+                      <h1>Health Status</h1>
+                    </div>
+                    <div class="summary-info-sub-header-ctn">
+                      <p>
+                        Your health metrics are stable and within normal range.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="summary-card-ctn activity-summary-card-ctn">
+                  <div class="summary-card-icon-ctn">
+                    <span class="material-symbols-outlined">update</span>
+                  </div>
+                  <div class="summary-info-ctn">
+                    <div class="summary-info-header-ctn">
+                      <h1>Recent Activity</h1>
+                    </div>
+                    <div class="summary-info-sub-header-ctn">
+                      <p>You have an upcoming appointment scheduled.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="patient-appointments-ctn">
+              <div class="appointments-title-ctn">
+                <div class="appointments-title-text-ctn">
+                  <h1>Upcoming Appointments</h1>
+                </div>
+
+                <div
+                  class="view-more-appointments-icon-ctn"
+                  title="See all appointments"
+                >
+                  <span class="material-symbols-outlined">expand_content</span>
+                </div>
+              </div>
+              <div class="appointment-cards-ctn">
+                <div class="appointment-card-ctn">
+                  <div class="appointment-info-ctn">
+                    <div class="appointment-img-ctn">
+                      <img src="./images/dr-patient.avif" alt="Dr-Patient image" />
+                    </div>
+                    <div class="appointement-info-headers-ctn">
+                      <div class="info-header-ctn">
+                        <h1>General Checkup</h1>
+                      </div>
+                      <div class="info-sub-header-ctn">
+                        <p>Dr. Emily Carter</p>
+                      </div>
+                      <div class="info-sub-header-ctn">
+                        <p>July 15, 2025, 10:00 AM</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="appointment-cta-ctn">
+                    <p>Details</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="patient-appointments-ctn prescriptions-ctn">
+              <div class="appointments-title-ctn">
+                <div
+                  class="appointments-title-text-ctn prescriptions-title-text-ctn"
+                >
+                  <h1>Active Prescriptions</h1>
+                </div>
+
+                <div
+                  class="view-more-appointments-icon-ctn"
+                  title="See all prescriptions"
+                >
+                  <span class="material-symbols-outlined">expand_content</span>
+                </div>
+              </div>
+
+              <div class="appointment-cards-ctn prescriptions-cards-ctn">
+                <div class="appointment-card-ctn prescriptions-card-ctn">
+                  <div class="appointment-info-ctn prescriptions-info-ctn">
+                    <div class="appointment-img-ctn prescriptions-img-ctn">
+                      <img src="./images/medication.avif" alt="Medication image" />
+                    </div>
+                    <div class="appointement-info-headers-ctn">
+                      <div class="info-header-ctn">
+                        <h1>Lisinopril 10mg</h1>
+                      </div>
+                      <div class="info-sub-header-ctn">
+                        <p>Dosage: 20mg | Refills left: 2</p>
+                      </div>
+                      <div class="info-sub-header-ctn">
+                        <p>Due in 5 days</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="appointment-cta-ctn">
+                    <p>Refill</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="patient-med-history-ctn">
+            <div class="med-history-top-ctn">
+              <div class="med-history-title-text-ctn">
+                <h1>Medical History Overview</h1>
+              </div>
+
+              <div class="history-overviews-ctn last-visit-ctn">
+                <div class="visit-history-overview-ctn">
+                  <p>Last Visit</p>
+                </div>
+                <div class="visit-history-overview-ctn visit-date-ctn">
+                  <p>June 20, 2025</p>
+                </div>
+              </div>
+
+              <div class="history-overviews-ctn conditions-ctn">
+                <div class="condition-history-overview-ctn">
+                  <p>Current Conditions</p>
+                </div>
+                <div class="condition-history-overview-items-ctn">
+                  <div class="condition-history-overview-ctn">
+                    <p>Hypertension</p>
+                  </div>
+                  <div class="condition-history-overview-ctn">
+                    <p>Type 2, Diabetes</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="history-overviews-ctn allergies-ctn">
+                <div class="allergies-history-overview-ctn">
+                  <p>Allergies</p>
+                </div>
+
+                <div class="allergies-history-overview-items-ctn">
+                  <div class="allergies-history-overview-ctn">
+                    <p>Penicillin</p>
+                  </div>
+                  <div class="allergies-history-overview-ctn">
+                    <p>Pollen</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="med-history-bottom-ctn">
+              <div class="records-cta-sub-header-ctn">
+                <p>For a comprehensive view of your health journey.</p>
+              </div>
+
+              <div class="records-cta-btn-ctn">
+                <button>
+                  <span class="material-symbols-outlined"> folder_shared </span>
+                  Access Full Records
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
